@@ -1,8 +1,8 @@
-<p><a href="https://nynu2009-stack.github.io/personal-portfolio/"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/cover-mobile.svg?v=flux"><img src="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/cover.svg?v=flux" width="100%" alt="Jimmy Lee 李金明 · 资深商业化产品经理 · 8 年产品经验 · 打开个人作品集"></picture></a></p>
+<p><a href="https://nynu2009-stack.github.io/personal-portfolio/"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/cover-mobile.svg?v=roles"><img src="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/cover.svg?v=roles" width="100%" alt="Jimmy Lee 李金明 · 商业化产品经理 → AI 产品经理 · 8 年产品经验，近 2 年牵头公司系统的 AI 化转型 · 打开个人作品集"></picture></a></p>
 
-在创客贴做产品策略时，我会把个人用户和小团队分开看。一个人做图，可能愿意为省下十分钟付费。一个团队做图，可能更在意能不能少改两轮稿。
+我有 8 年产品经验，早期担任商业化产品经理。**近 2 年，我作为 AI 产品经理，牵头推进公司系统的 AI 化转型。**
 
-做 AI 产品时，我也想弄清楚，**用户愿意为哪一步付费？**
+在创客贴做产品策略时，我关心个人用户和小团队各自愿意为什么付费。现在，我把同样的问题带到 AI 产品里，既看它能为用户省下多少时间，也看交付的结果能否直接使用。
 
 [个人作品集](https://nynu2009-stack.github.io/personal-portfolio/)　 ·　 [产品经历](https://nynu2009-stack.github.io/personal-portfolio/#experience)　 ·　 [全部仓库](https://github.com/nynu2009-stack?tab=repositories)
 
