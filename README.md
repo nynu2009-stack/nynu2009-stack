@@ -1,32 +1,55 @@
-# Hi, I'm Jimmy Lee (李金明) 👋
+<a href="https://nynu2009-stack.github.io/personal-portfolio/"><picture>
+  <source media="(max-width: 740px)" srcset="./assets/cover-mobile.svg">
+  <img src="./assets/cover.svg" width="100%" alt="Jimmy Lee 李金明 · 资深商业化产品经理 · 8 年产品经验 · 打开个人作品集">
+</picture></a>
 
-**AI Product Manager** · 8 年互联网产品经验，专注业务架构、增长策略与 AI Agent 产品化落地。
+在创客贴做产品策略时，我会把个人用户和小团队分开看。一个人做图，可能愿意为省下十分钟付费。一个团队做图，可能更在意能不能少改两轮稿。
 
-我关注如何把大模型与 Agent 能力真正接入业务流程——从需求定义、工作流编排、Skill 沉淀到效果评测，做出“可用、稳定、可复用”的产品方案，而不只是停留在 Demo 阶段。
+做 AI 产品时，我也想弄清楚，**用户愿意为哪一步付费？**
+
+[个人作品集](https://nynu2009-stack.github.io/personal-portfolio/)　 ·　 [产品经历](https://nynu2009-stack.github.io/personal-portfolio/#experience)　 ·　 [全部仓库](https://github.com/nynu2009-stack?tab=repositories)
+
+<a href="https://github.com/nynu2009-stack/nynu2009-stack/blob/main/notes/pricing.md"><picture>
+  <source media="(max-width: 740px)" srcset="./assets/pricing-mobile.svg">
+  <img src="./assets/pricing.svg" width="100%" alt="01 商业化笔记 · 读一篇 AI 产品定价推演">
+</picture></a>
+
+**商家要四张商品图，只拿到一张能上架的，该怎么扣费？**
+
+我给同一笔模拟订单开了两张账单，分别按生成任务和合格图片计费。哪种规则更容易让商家接受？算上返工和人工复核，还能留下多少毛利？
+
+[阅读定价推演](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/notes/pricing.md)　 ·　 [业务判断方法](https://nynu2009-stack.github.io/personal-portfolio/#method)
+
+<a href="https://github.com/nynu2009-stack/xiangchang-product-studio"><picture>
+  <source media="(max-width: 740px)" srcset="./assets/studio-mobile.svg">
+  <img src="./assets/studio.svg" width="100%" alt="02 像场 Studio · 打开商品场景图 Agent 仓库">
+</picture></a>
+
+**把一张白底照变成商品场景图。** 商家选好比例、场景和张数，像场按 Dify 的实际进度展示生成过程。如果只返回一部分，界面会同时显示请求张数和实际张数，已有的图仍能逐张下载。
+
+[项目源码](https://github.com/nynu2009-stack/xiangchang-product-studio)　 ·　 [张数校验](https://github.com/nynu2009-stack/xiangchang-product-studio/blob/main/netlify/lib/run-dify.mts#L55-L57)　 ·　 [人工验收](https://github.com/nynu2009-stack/xiangchang-product-studio/blob/main/docs/product-image-acceptance.md)
+
+<a href="https://github.com/nynu2009-stack/agent-skills"><picture>
+  <source media="(max-width: 740px)" srcset="./assets/skills-mobile.svg">
+  <img src="./assets/skills.svg" width="100%" alt="03 Agent Skills · 打开写作、设计与演示技能库">
+</picture></a>
+
+**从一份产品方案到一场演示。** 我把写作、界面设计和网页演示整理成 5 个可以单独使用的技能。用 Claude Code、Codex 或 Cursor 做网页时，可以先写清字体、颜色和间距，再按这套规范生成界面。
+
+[写作与改稿](https://github.com/nynu2009-stack/agent-skills/tree/main/writing)　 ·　 [网页设计](https://github.com/nynu2009-stack/agent-skills/tree/main/design/web-design)　 ·　 [网页演示](https://github.com/nynu2009-stack/agent-skills/tree/main/presentation/web-video-presentation)
 
 ---
 
-### 🧭 专注方向
+<details>
+<summary><strong>资料索引</strong>　 ·　 产品经历、工具与参考项目</summary>
 
-- **AI Agent 产品设计**：企业办公与业务场景的 Agent 架构、工具调用（MCP / Skills）与人机协作体验
-- **Workflow 与可复用资产**：面向内容生产、设计与演示等高频场景的 Agent Skills 标准化沉淀
-- **产品逻辑与商业落地**：8 年 C 端与 B 端产品实战经验（覆盖在线设计、社区电商、金融及企业服务）
+- [8 年产品经历](https://nynu2009-stack.github.io/personal-portfolio/#experience)　在线设计、社区电商、金融助销和企业服务。
+- [我的产品方法](https://nynu2009-stack.github.io/personal-portfolio/#method)　拆解营收、设计 Agent 工作流、评测 RAG 检索和回答质量。
+- [personal-portfolio](https://github.com/nynu2009-stack/personal-portfolio)　个人作品集源码，包含从业务需求到 Agent 验收的交互案例。
+- [skills-daquan](https://github.com/nynu2009-stack/skills-daquan)　早期技能合集，三个技能都已收录到 [Agent Skills](https://github.com/nynu2009-stack/agent-skills)。
+- [web-design](https://github.com/nynu2009-stack/web-design)　网页设计规范。Fork 自 [xiaopu-ai](https://github.com/xiaopu-ai/web-design)。
+- [idea-to-launch-kit](https://github.com/nynu2009-stack/idea-to-launch-kit)　从需求到上线的产品开发工具包。Fork 自 [hubooooooo](https://github.com/hubooooooo/idea-to-launch-kit)。
 
----
+</details>
 
-### 📌 精选开源仓库
-
-| 仓库 | 定位 | 核心内容 |
-| --- | --- | --- |
-| [**agent-skills**](https://github.com/nynu2009-stack/agent-skills) | 可复用 Agent Skills 技能库 | 覆盖写作（含主力写作风格规范）、Web 视觉设计与网页演示，适配 Claude Code / Codex / Cursor |
-| [**xiangchang-product-studio**](https://github.com/nynu2009-stack/xiangchang-product-studio) | 像场 Studio · AI 商品场景图 Agent | 基于 Dify Chatflow 的商品场景图生成应用，支持浏览器端图片压缩、实时进度与一键下载 |
-
----
-
-### 🛠 常用工具栈
-
-`Claude Code` · `Cursor` · `Codex` · `Dify` · `MCP` · `Agent Skills` · `RAG` · `Agent Eval`
-
----
-
-> 持续更新 AI 产品实践、Agent 工作流与开源技能库，欢迎交流与指正。
+欢迎带着具体场景来聊。[讨论商品图交付](https://github.com/nynu2009-stack/xiangchang-product-studio/issues)　 ·　 [交流技能用法](https://github.com/nynu2009-stack/agent-skills/issues)
