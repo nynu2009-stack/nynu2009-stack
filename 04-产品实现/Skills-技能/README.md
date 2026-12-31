@@ -2,7 +2,10 @@
 
 # Skills · 可复用技能
 
-[商品图交付复核 Skill](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/04-%E4%BA%A7%E5%93%81%E5%AE%9E%E7%8E%B0/Skills-%E6%8A%80%E8%83%BD/image-delivery-brief/SKILL.md)　·　中文改编，仅提供文本模板，未安装
+中文改编资料　·　仅提供文本模板，未安装
+
+- 企业客服助手　[把五份试用记录整理成复盘清单](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/04-%E4%BA%A7%E5%93%81%E5%AE%9E%E7%8E%B0/Skills-%E6%8A%80%E8%83%BD/support-test-debrief/SKILL.md)
+- 商品图交付　[商品图交付复核 Skill](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/04-%E4%BA%A7%E5%93%81%E5%AE%9E%E7%8E%B0/Skills-%E6%8A%80%E8%83%BD/image-delivery-brief/SKILL.md)
 
 ## 按任务选用技能
 
