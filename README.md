@@ -1,4 +1,4 @@
-<p><a href="https://github.com/nynu2009-stack?tab=repositories"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/cover-mobile.svg?v=regular"><img src="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/cover.svg?v=regular" width="100%" alt="Jimmy Lee 李金明 · 商业化产品经理 · AI 产品经理 · 8 年产品经验 · 浏览公开仓库"></picture></a></p>
+<p><a href="https://github.com/nynu2009-stack?tab=repositories"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/cover-mobile.svg?v=compact"><img src="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/cover.svg?v=compact" width="100%" alt="Jimmy Lee 李金明 · 商业化产品经理 · AI 产品经理 · 8 年产品经验 · 浏览公开仓库"></picture></a></p>
 
 我做了 8 年产品，早期专注商业化，近 2 年牵头公司系统的 AI 化转型。
 
