@@ -1,0 +1,23 @@
+[Jimmy Lee](https://github.com/nynu2009-stack)　/　[商业化策略](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5)　/　指标设计
+
+# 增长与留存
+
+## 用户会在下次上新时回来吗？
+
+商品图的需求可能集中在上新前。可以分开观察首次拿到合格结果、首次付费和下一次付费，避免把反复重试当成增长。
+
+| 阶段 | 建议口径 |
+| --- | --- |
+| 首次获得价值 | 首次提交后 7 天内至少拿到一张合格图的商家数 ÷ 观察满 7 天的首次提交商家数 |
+| 首次付费 | 首次提交后 30 天内完成首笔有效付款的商家数 ÷ 观察满 30 天的首次提交商家数 |
+| 复购 | 首笔有效付款后 60 天内再次有效付款的商家数 ÷ 首次付款后已观察满 60 天的商家数 |
+
+这是指标设计示例。按商家去重，排除测试订单和全额退款。观察期应根据实际采购周期调整，低频和高频商家分开比较。
+
+若付费率上升，继续检查退款、人工复核成本和复购，判断新增付费能否持续。
+
+[回到使用场景](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E7%94%A8%E6%88%B7%E4%BB%B7%E5%80%BC%E4%B8%8E%E4%BB%98%E8%B4%B9%E6%84%8F%E6%84%BF)　·　[核算变动成本](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%AE%9A%E4%BB%B7%E4%B8%8E%E6%88%90%E6%9C%AC)
+
+---
+
+[商业化策略](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5)　·　[按场景查找](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases)　·　[回到主页](https://github.com/nynu2009-stack)

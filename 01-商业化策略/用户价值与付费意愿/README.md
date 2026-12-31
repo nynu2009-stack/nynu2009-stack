@@ -1,0 +1,22 @@
+[Jimmy Lee](https://github.com/nynu2009-stack)　/　[商业化策略](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5)　/　访谈提纲
+
+# 用户价值与付费意愿
+
+## 谁愿意为一张商品图付费？
+
+以商家上新为例。先问清最近一次真实任务，再谈价格。以下问题用于访谈，尚无调研结论。
+
+| 想弄清的事 | 可以这样追问 |
+| --- | --- |
+| 原来的做法 | 上次上新，从拿到商品到图片上架，分别是谁在做？ |
+| 最贵的一步 | 哪一步花钱最多？哪一步耗时最长？返工过几次？ |
+| 购买决定 | 谁使用，谁验收，谁决定花这笔钱？ |
+| 付费条件 | 如果只拿到一半可用图片，哪部分仍值得付费？为什么？ |
+
+把「愿意试用」「首次付款」「实际复购」分开记录。只听到一句“挺有用”，还无法判断购买意愿。
+
+[查看商品图场景](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases/product-images)　·　[比较两种收费方式](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%AE%9A%E4%BB%B7%E4%B8%8E%E6%88%90%E6%9C%AC)
+
+---
+
+[商业化策略](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5)　·　[按场景查找](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases)　·　[回到主页](https://github.com/nynu2009-stack)

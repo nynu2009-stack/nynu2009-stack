@@ -4,6 +4,8 @@
 
 什么样的结果值得用户付费？如果 AI 只完成了一半，余下的工作和成本由谁承担？
 
+[商业化策略](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5)　·　[AI 业务转型](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B)　·　[产品决策](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/03-%E4%BA%A7%E5%93%81%E5%86%B3%E7%AD%96)　·　[产品实现](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/04-%E4%BA%A7%E5%93%81%E5%AE%9E%E7%8E%B0)
+
 <p><a href="https://github.com/nynu2009-stack/xiangchang-product-studio"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/case-study-mobile.svg?v=studio"><img src="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/case-study.svg?v=studio" width="100%" alt="像场 Studio · 商品图生成原型 · 生成结束，就算交付了吗？"></picture></a></p>
 
 [像场 Studio](https://github.com/nynu2009-stack/xiangchang-product-studio) 用一张商品白底照生成场景图。比如，商家想把保温杯放到清晨的办公桌上。背景可以变，杯盖却不能从翻盖变成旋盖。
