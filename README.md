@@ -1,20 +1,20 @@
 <p><a href="https://github.com/nynu2009-stack?tab=repositories"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/cover-mobile.svg?v=compact"><img src="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/cover.svg?v=compact" width="100%" alt="Jimmy Lee 李金明 · 商业化产品经理 · AI 产品经理 · 8 年产品经验 · 浏览公开仓库"></picture></a></p>
 
-我做了 8 年产品，早期专注商业化，近 2 年牵头公司系统的 AI 化转型。
+评估一个 AI 产品时，我先问两件事。用户愿意为什么结果付费？算上复核和返工，这笔账还成立吗？
 
-什么样的结果值得用户付费？如果 AI 只完成了一半，余下的工作和成本由谁承担？
+<p><a href="https://github.com/nynu2009-stack/nynu2009-stack/tree/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5"><picture><source media="(max-width: 940px)" srcset="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/nav-value-mobile.svg?v=1"><img src="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/nav-value.svg?v=1" width="50%" alt="商业化策略 · 付费意愿、定价与留存"></picture></a><a href="https://github.com/nynu2009-stack/nynu2009-stack/tree/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B"><picture><source media="(max-width: 940px)" srcset="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/nav-transform-mobile.svg?v=1"><img src="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/nav-transform.svg?v=1" width="50%" alt="AI 业务转型 · 流程分工与知识检索"></picture></a><br><a href="https://github.com/nynu2009-stack/nynu2009-stack/tree/main/03-%E4%BA%A7%E5%93%81%E5%86%B3%E7%AD%96"><picture><source media="(max-width: 940px)" srcset="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/nav-decision-mobile.svg?v=1"><img src="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/nav-decision.svg?v=1" width="50%" alt="产品决策 · 需求取舍与评测验收"></picture></a><a href="https://github.com/nynu2009-stack/nynu2009-stack/tree/main/04-%E4%BA%A7%E5%93%81%E5%AE%9E%E7%8E%B0"><picture><source media="(max-width: 940px)" srcset="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/nav-build-mobile.svg?v=1"><img src="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/nav-build.svg?v=1" width="50%" alt="产品实现 · Agent、Skills 与 MCP"></picture></a></p>
 
-[商业化策略](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5)　·　[AI 业务转型](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B)　·　[产品决策](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/03-%E4%BA%A7%E5%93%81%E5%86%B3%E7%AD%96)　·　[产品实现](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/04-%E4%BA%A7%E5%93%81%E5%AE%9E%E7%8E%B0)
+[企业 AI 客服助手](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases/enterprise-support)　·　模拟评审
+
+每月省下 40 小时，我会先暂缓年付。扣除维护时间，再看排班表，能用来处理积压工单的只有 15 小时。按每小时 80 元算，比 1,400 元的月费少了 200 元。
+
+[下载 Excel 试算表](https://github.com/nynu2009-stack/nynu2009-stack/raw/main/cases/enterprise-support/ai-renewal.xlsx)　·　[什么条件下值得续费？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E7%94%A8%E6%88%B7%E4%BB%B7%E5%80%BC%E4%B8%8E%E4%BB%98%E8%B4%B9%E6%84%8F%E6%84%BF/renewal-value.md)　·　[试点复审记录](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/03-%E4%BA%A7%E5%93%81%E5%86%B3%E7%AD%96/%E9%9C%80%E6%B1%82%E5%8F%96%E8%88%8D/pilot-review.md)
 
 <p><a href="https://github.com/nynu2009-stack/xiangchang-product-studio"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/case-study-mobile.svg?v=studio"><img src="https://raw.githubusercontent.com/nynu2009-stack/nynu2009-stack/main/assets/case-study.svg?v=studio" width="100%" alt="像场 Studio · 商品图生成原型 · 生成结束，就算交付了吗？"></picture></a></p>
 
-[像场 Studio](https://github.com/nynu2009-stack/xiangchang-product-studio) 用一张商品白底照生成场景图。比如，商家想把保温杯放到清晨的办公桌上。背景可以变，杯盖却不能从翻盖变成旋盖。
+[像场 Studio](https://github.com/nynu2009-stack/xiangchang-product-studio) 用一张商品白底照生成场景图。背景可以换成清晨的办公桌，保温杯的翻盖却不能变成旋盖。系统核对返回张数，商品是否保真，由人对照原图验收。
 
-[交付标准](https://github.com/nynu2009-stack/xiangchang-product-studio/blob/main/docs/product-image-acceptance.md)　系统核对请求和返回的张数，商家可以先下载已有的图。商品有没有被改动，留给人对照原图验收。
-
-[异常处理](https://github.com/nynu2009-stack/xiangchang-product-studio/blob/main/app/page.tsx#L154-L162)　用户点了停止，界面显示「已停止等待」。如果后台没有确认停止，界面会提醒用户先查任务状态，以免重复生成。
-
-[商业化推演](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/cases/product-images/pricing.md)　如果按生成任务收费，商家可能为用不了的图买单。如果按合格图收费，平台能否覆盖重试和复核成本？
+[交付与异常处理](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases/product-images)　·　[逐张验收单](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/cases/product-images/acceptance.md)　·　[补一张图划算吗？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%AE%9A%E4%BB%B7%E4%B8%8E%E6%88%90%E6%9C%AC/retry-economics.md)
 
 <details>
 <summary>看一笔模拟订单　·　要 4 张，返回 2 张，能上架 1 张</summary>
@@ -31,9 +31,9 @@
 
 ---
 
-流程设计推演　·　[AI 可以整理用户反馈，应该允许它直接回复或关闭问题吗？](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases/feedback-review)
+[用户反馈助手](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases/feedback-review)　·　模拟评审中，新版从答对 4 题提高到答对 5 题，却在没有记录时承诺退款明天到账。[为什么暂停发布？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/03-%E4%BA%A7%E5%93%81%E5%86%B3%E7%AD%96/Evals-%E8%AF%84%E6%B5%8B%E4%B8%8E%E9%AA%8C%E6%94%B6/release-check.md)
 
-[案例与评审资料](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases)　·　[全部仓库](https://github.com/nynu2009-stack?tab=repositories)　·　[讨论像场的产品设计](https://github.com/nynu2009-stack/xiangchang-product-studio/issues)
+[全部案例与 22 份资料](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases)　·　[个人作品集](https://nynu2009-stack.github.io/personal-portfolio/)　·　[讨论像场的产品设计](https://github.com/nynu2009-stack/xiangchang-product-studio/issues)
 
 <details>
 <summary>工作资料与项目来源</summary>
