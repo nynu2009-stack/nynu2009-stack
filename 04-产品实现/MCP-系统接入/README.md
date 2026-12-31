@@ -2,6 +2,8 @@
 
 # MCP · 系统接入
 
+[只读反馈接入的权限与验收](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/04-%E4%BA%A7%E5%93%81%E5%AE%9E%E7%8E%B0/MCP-%E7%B3%BB%E7%BB%9F%E6%8E%A5%E5%85%A5/read-only-contract.md)　·　中文改编
+
 ## 让 AI 查询反馈，需要开放哪些操作？
 
 MCP 是一种连接 AI 应用、外部工具和数据的协议。下面用公开反馈整理作为接入评审示例，尚未发布可安装的 MCP 服务。

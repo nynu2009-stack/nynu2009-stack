@@ -2,6 +2,8 @@
 
 # 定价与成本
 
+[补一张图，最多值得花多少钱？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%AE%9A%E4%BB%B7%E4%B8%8E%E6%88%90%E6%9C%AC/retry-economics.md)　·　中文改编
+
 ## 先让两种报价可比
 
 [打开可复制的定价试算表](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/cases/product-images/pricing.md)
