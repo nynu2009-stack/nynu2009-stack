@@ -1,4 +1,4 @@
-[Jimmy Lee](https://github.com/nynu2009-stack)　/　[产品工具箱](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/toolkit)　/　交付验收单
+[Jimmy Lee](https://github.com/nynu2009-stack)　/　[商品图交付](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases/product-images)　/　交付验收单
 
 # 商品图交付验收单
 
@@ -36,4 +36,4 @@
 
 本次可交付 ____ 张。尚缺 ____ 张。需要重做的原因 ____。下一轮只调整 ____，再用同一组样本验证。
 
-[查看像场验收手册](https://github.com/nynu2009-stack/xiangchang-product-studio/blob/main/docs/product-image-acceptance.md)　·　[按合格张数试算](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/toolkit/pricing-worksheet.md)
+[查看像场验收手册](https://github.com/nynu2009-stack/xiangchang-product-studio/blob/main/docs/product-image-acceptance.md)　·　[按合格张数试算](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/cases/product-images/pricing.md)

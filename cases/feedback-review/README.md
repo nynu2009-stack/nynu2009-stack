@@ -1,12 +1,12 @@
-[Jimmy Lee](https://github.com/nynu2009-stack)　/　[产品工具箱](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/toolkit)　/　MCP 接入评估
+[Jimmy Lee](https://github.com/nynu2009-stack)　/　[案例与评审资料](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases)　/　用户反馈处理
 
-# AI 需要接入外部系统吗？
+# 让 AI 整理反馈，谁来决定回复和关闭？
 
-MCP 是一种让 AI 应用按统一方式连接外部数据和工具的协议。这张清单用于产品评审，帮助团队判断要不要接、允许做什么、出了问题怎么办。
+> 产品评审练习。以下是一个假设场景，尚未开发或上线。
 
 ## 先看任务是否值得接入
 
-假设运营每周要从公开项目的反馈中整理重复问题。只做一次时，把筛选好的反馈文本交给 AI 就可以验证需求。每周都要重复整理、手动复制还容易漏掉更新时，可以考虑通过 MCP 读取指定项目的公开反馈。
+假设运营每周要从公开项目的反馈中整理重复问题。只做一次时，把筛选好的反馈文本交给 AI 就可以验证需求。每周都要重复整理、手动复制还容易漏掉更新时，可以考虑让 AI 只读访问指定项目的公开反馈。MCP 是连接 AI 应用和外部数据、工具的一种协议，可以作为接入方式之一。
 
 第一版只生成一份带来源链接的候选清单，由运营复核。修改、关闭和回复反馈都不在这个范围内。
 
@@ -36,4 +36,4 @@ MCP 是一种让 AI 应用按统一方式连接外部数据和工具的协议。
 判断依据　________  
 负责人、复评日期和停止条件　________
 
-这是一个假设场景和评估模板。协议说明见 [MCP 官方项目](https://github.com/modelcontextprotocol/modelcontextprotocol)。
+协议说明见 [MCP 官方项目](https://github.com/modelcontextprotocol/modelcontextprotocol)。

@@ -1,4 +1,4 @@
-[Jimmy Lee](https://github.com/nynu2009-stack)　/　[产品工具箱](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/toolkit)　/　定价试算表
+[Jimmy Lee](https://github.com/nynu2009-stack)　/　[商品图交付](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases/product-images)　/　定价试算表
 
 # 同一笔商品图订单，两种收费方式
 
@@ -39,4 +39,4 @@
 
 本表只比较一笔订单的收入与变动成本。评估定价时还要看退款、争议和复购，不能据此断定用户更愿意接受哪一种规则。
 
-[阅读完整推演](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/articles/ai-image-pricing.md)　·　[填写交付验收单](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/toolkit/image-delivery-checklist.md)
+[返回像场 Studio](https://github.com/nynu2009-stack/xiangchang-product-studio)　·　[填写交付验收单](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/cases/product-images/acceptance.md)
