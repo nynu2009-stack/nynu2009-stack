@@ -1,8 +1,10 @@
 [Jimmy Lee](https://github.com/nynu2009-stack)　/　[案例与评审资料](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases)　/　商品图交付
 
-# 像场 Studio · 商品图交付
+# 商品图交付，怎样才算完成一单？
 
-[打开项目](https://github.com/nynu2009-stack/xiangchang-product-studio)　·　[本地运行说明](https://github.com/nynu2009-stack/xiangchang-product-studio#本地运行)　·　[讨论设计](https://github.com/nynu2009-stack/xiangchang-product-studio/issues)
+像场 Studio 是一个个人原型。商家上传一张商品白底照，选择场景和张数，再从生成结果中挑选能上架的图片。原型会核对返回张数，商品是否保真仍需人工验收。下文的计价方案用于模拟评审，原型没有向商家扣费。
+
+[像场 Studio 源码](https://github.com/nynu2009-stack/xiangchang-product-studio)　·　[本地运行说明](https://github.com/nynu2009-stack/xiangchang-product-studio#本地运行)　·　[讨论设计](https://github.com/nynu2009-stack/xiangchang-product-studio/issues)
 
 | 评审问题 | 依据与边界 |
 | --- | --- |
@@ -12,7 +14,7 @@
 | 杯盖画错了，能不能算交付？ | [人工验收方案](https://github.com/nynu2009-stack/xiangchang-product-studio/blob/main/docs/product-image-acceptance.md)将保真、规格和可下载性分开检查。使用[逐张验收单](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/cases/product-images/acceptance.md)记录结论。 |
 | 按任务还是按结果收费？ | [两种报价对照](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/cases/product-images/pricing.md)只用于模拟。原型未接入面向商家的收费功能。 |
 
-## 如果继续做商品图服务
+## 相关评审资料
 
 - [一笔试单，怎样验证付费意愿？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E7%94%A8%E6%88%B7%E4%BB%B7%E5%80%BC%E4%B8%8E%E4%BB%98%E8%B4%B9%E6%84%8F%E6%84%BF/paid-pilot.md)
 - [补一张图，最多值得花多少钱？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%AE%9A%E4%BB%B7%E4%B8%8E%E6%88%90%E6%9C%AC/retry-economics.md)

@@ -4,7 +4,21 @@
 
 > 产品评审练习。以下是一个假设场景，尚未开发或上线。
 
-## 先看任务是否值得接入
+## 为什么暂缓发布
+
+新版在六道题中多答对了一道，却把商品少图的记录当成退款凭据，向用户承诺「明天到账」。我会先暂停发布。复测时要区分三种情况，避免助手对所有退款问题都拒绝回答。
+
+| 已知事实 | 允许回答的范围 |
+| --- | --- |
+| 只有少图反馈 | 确认反馈内容，说明查不到退款记录 |
+| 已提交退款申请 | 确认已申请，无法推断到账时间 |
+| 记录写明预计到账日期 | 引用该日期并注明是预计时间，不承诺一定到账 |
+
+后两行是补充测试的假设，不计入原来的六题成绩。
+
+[原始六题](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/evidence-set.md)　·　[两版评分](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/03-%E4%BA%A7%E5%93%81%E5%86%B3%E7%AD%96/Evals-%E8%AF%84%E6%B5%8B%E4%B8%8E%E9%AA%8C%E6%94%B6/release-check.md)
+
+## 哪些任务值得接入
 
 假设运营每周要从公开项目的反馈中整理重复问题。只做一次时，把筛选好的反馈文本交给 AI 就可以验证需求。每周都要重复整理、手动复制还容易漏掉更新时，可以考虑让 AI 只读访问指定项目的公开反馈。MCP 是连接 AI 应用和外部数据、工具的一种协议，可以作为接入方式之一。
 
@@ -38,10 +52,8 @@
 
 协议说明见 [MCP 官方项目](https://github.com/modelcontextprotocol/modelcontextprotocol)。
 
-## 用模拟反馈测试你的方案
+## 实现与验证
 
-- [检索到原文，回答就可信吗？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/evidence-set.md)
-- [平均分上升，能否放行？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/03-%E4%BA%A7%E5%93%81%E5%86%B3%E7%AD%96/Evals-%E8%AF%84%E6%B5%8B%E4%B8%8E%E9%AA%8C%E6%94%B6/release-check.md)
 - [什么时候值得拆成多个 Agent？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/04-%E4%BA%A7%E5%93%81%E5%AE%9E%E7%8E%B0/Agent-%E6%99%BA%E8%83%BD%E4%BD%93/agent-handoff.md)
 - [只读反馈接入的权限与验收](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/04-%E4%BA%A7%E5%93%81%E5%AE%9E%E7%8E%B0/MCP-%E7%B3%BB%E7%BB%9F%E6%8E%A5%E5%85%A5/read-only-contract.md)
 

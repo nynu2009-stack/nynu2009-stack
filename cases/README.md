@@ -2,20 +2,16 @@
 
 # 案例与评审资料
 
-从一个具体决定开始。像场是个人开源原型，客服与反馈案例是模拟演练。所有报价、测试结果和工单数据均为示例。
+三个场景，22 份资料。客服和用户反馈是模拟评审，商品图案例基于个人原型。报价、工单和评测数据均为示例。
 
-| 场景 | 先回答一个问题 | 可直接使用 |
-| --- | --- | --- |
-| [企业 AI 客服助手](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases/enterprise-support) | 省下 40 小时，为什么还要暂缓年付？ | [Excel 续费试算](https://github.com/nynu2009-stack/nynu2009-stack/raw/main/cases/enterprise-support/ai-renewal.xlsx) · [复审记录](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/03-%E4%BA%A7%E5%93%81%E5%86%B3%E7%AD%96/%E9%9C%80%E6%B1%82%E5%8F%96%E8%88%8D/pilot-review.md) |
-| [像场 Studio](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases/product-images) | 要 4 张图，只有 1 张合格，怎么计费？ | [验收单](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/cases/product-images/acceptance.md) · [定价试算](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/cases/product-images/pricing.md) |
-| [用户反馈处理](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases/feedback-review) | 助手答对更多题，为什么还要暂停上线？ | [六题样本](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/evidence-set.md) · [版本评审](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/03-%E4%BA%A7%E5%93%81%E5%86%B3%E7%AD%96/Evals-%E8%AF%84%E6%B5%8B%E4%B8%8E%E9%AA%8C%E6%94%B6/release-check.md) |
+### [企业 AI 客服助手](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases/enterprise-support)　·　采购与自建
 
-## 企业 AI 客服助手
+从排班表核对节省的工时，再比较采购和自建的成本。试点结束时，哪些任务可以继续，哪些必须交回人工？
 
-[完整案例](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases/enterprise-support)　·　[选套餐](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%AE%9A%E4%BB%B7%E4%B8%8E%E6%88%90%E6%9C%AC/plan-comparison.md)　·　[评估共建](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/shared-service.md)　·　[演练恢复](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/recovery-review.md)
+[续费试算表（Excel）](https://github.com/nynu2009-stack/nynu2009-stack/raw/main/cases/enterprise-support/ai-renewal.xlsx)　·　[共建预算](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/shared-service.md)　·　[试点复审](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/03-%E4%BA%A7%E5%93%81%E5%86%B3%E7%AD%96/%E9%9C%80%E6%B1%82%E5%8F%96%E8%88%8D/pilot-review.md)
 
 <details>
-<summary>展开 12 份材料与方法来源</summary>
+<summary>查看 12 份资料与方法来源</summary>
 
 | 方向 | 打开材料 | 查看原方法 |
 | --- | --- | --- |
@@ -34,12 +30,14 @@
 
 </details>
 
-## 商品图交付与用户反馈
+### [商品图交付](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases/product-images)　·　验收与计价
 
-[个人原型源码](https://github.com/nynu2009-stack/xiangchang-product-studio)　·　[自动补图决策](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/03-%E4%BA%A7%E5%93%81%E5%86%B3%E7%AD%96/%E9%9C%80%E6%B1%82%E5%8F%96%E8%88%8D/retry-decision.md)　·　[反馈助手接入边界](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/04-%E4%BA%A7%E5%93%81%E5%AE%9E%E7%8E%B0/MCP-%E7%B3%BB%E7%BB%9F%E6%8E%A5%E5%85%A5/read-only-contract.md)
+图片已经生成，杯盖却画错了。用同一笔订单比较两种收费方式，再算补一张图是否划算。
+
+[像场 Studio 源码](https://github.com/nynu2009-stack/xiangchang-product-studio)　·　[逐张验收单](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/cases/product-images/acceptance.md)　·　[定价试算](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/cases/product-images/pricing.md)
 
 <details>
-<summary>展开商品图交付的 6 份材料与方法来源</summary>
+<summary>查看 6 份资料与方法来源</summary>
 
 | 方向 | 打开材料 | 查看原方法 |
 | --- | --- | --- |
@@ -52,8 +50,14 @@
 
 </details>
 
+### [用户反馈助手](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases/feedback-review)　·　评测与发布
+
+用六道题对照检索证据和最终答复。助手能整理反馈时，是否也该允许它回复用户、关闭问题？
+
+[六题样本](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/evidence-set.md)　·　[发布评审](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/03-%E4%BA%A7%E5%93%81%E5%86%B3%E7%AD%96/Evals-%E8%AF%84%E6%B5%8B%E4%B8%8E%E9%AA%8C%E6%94%B6/release-check.md)　·　[接入权限](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/04-%E4%BA%A7%E5%93%81%E5%AE%9E%E7%8E%B0/MCP-%E7%B3%BB%E7%BB%9F%E6%8E%A5%E5%85%A5/read-only-contract.md)
+
 <details>
-<summary>展开用户反馈处理的 4 份材料与方法来源</summary>
+<summary>查看 4 份资料与方法来源</summary>
 
 | 方向 | 打开材料 | 查看原方法 |
 | --- | --- | --- |
@@ -66,4 +70,18 @@
 
 ---
 
-上述 22 份中文改编资料取材于 17 个项目。每份末尾均附原方法的固定版本、许可与改动说明。所选片段适用 CC0 1.0，未为第三方商标、外链项目或本仓库的其他文件授予许可。
+### 来源与许可
+
+22 份中文改编资料取材于 17 个项目。每份资料末尾都附有原文的固定版本、许可和改编说明。所选片段适用 CC0 1.0。其他文件、外链项目及商标的使用条件需分别核对。
+
+<details>
+<summary>其他仓库、参考项目与归档</summary>
+
+- [Agent Skills](https://github.com/nynu2009-stack/agent-skills)　收录写作、界面设计和网页演示技能。网页设计来自 [xiaopu-ai](https://github.com/xiaopu-ai/web-design)，文档转网页和网页演示来自 [Garden Skills](https://github.com/ConardLi/garden-skills)。
+- [个人网站源码](https://github.com/nynu2009-stack/personal-portfolio)　包含商品图生成流程的交互示例。
+- [从想法到上线](https://github.com/nynu2009-stack/idea-to-launch-kit)　参考项目，派生自 [hubooooooo 的原仓库](https://github.com/hubooooooo/idea-to-launch-kit)。
+- 已归档的 [早期技能合集](https://github.com/nynu2009-stack/skills-daquan) 和 [网页设计规范](https://github.com/nynu2009-stack/web-design) 保留作版本参考。
+
+</details>
+
+[返回个人主页](https://github.com/nynu2009-stack)
