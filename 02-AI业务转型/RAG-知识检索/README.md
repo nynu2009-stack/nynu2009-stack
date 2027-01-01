@@ -4,8 +4,8 @@
 
 ### 方法选编
 
-- [关键词和向量检索的结果不同，先给模型看哪条？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/hybrid-ranking.md)　评审混合检索时，复算权重怎样改变资料排序，并核对向量检索是否真正启用。
-- [换检索方案，怎样用同一套题公平比较？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/retrieval-benchmark.md)　比较检索、重排和图谱方案时，先固定题库，再用评分和查询成本选择参数。
+- [改了混合检索权重，为什么客服还是找不到规则？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/hybrid-ranking.md)　先证明向量检索有结果，再看有效证据有没有进入模型上下文。
+- [两组问答都得 4.4 分，为什么先不选便宜的那组？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/retrieval-benchmark.md)　区分调参结果和发布决定，追查高风险错答、缺题与漏算成本。
 
 ### 案例与模板
 

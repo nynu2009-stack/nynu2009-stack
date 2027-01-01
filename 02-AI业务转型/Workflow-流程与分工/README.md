@@ -4,8 +4,8 @@
 
 ### 方法选编
 
-- [助手请人拍板时，要把哪些事说清楚？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/human-request.md)　交给审批人一张能看懂的请求单，说明选项、后果和没人回应时的处理方式。
-- [换班后，下一位同事如何接着做？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/shift-handoff.md)　当人和助手跨班次处理同一件事时，用一页交接单找回最新进度，避免重复执行。
+- [主管已经点了批准，助手能告诉客户延期成功吗？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/human-request.md)　把审批意见和业务执行分开，逐笔验证报价是否真的生效。
+- [夜班交接时，哪些退款决定可以留给 AI？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/shift-handoff.md)　用误放、误拦和人审容量决定哪些环节能自动化。
 
 ### 案例与模板
 

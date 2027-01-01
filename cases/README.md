@@ -6,25 +6,25 @@
 
 ## 专题资料
 
-以下 8 份资料按业务问题选编。自拟示例单独标出，点击来源可核对原文。
+以下 8 份资料从业务问题出发。每篇都标出原方法和自拟案例，点击原文选段可核对出处。
 
 ### [商业化策略](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5)　·　4 份
 
 | 主题 | 方法与示例 | 原文选段 |
 | --- | --- | --- |
-| 用户价值与付费意愿 | [每批省 40 分钟，商家愿意多付多少钱？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E7%94%A8%E6%88%B7%E4%BB%B7%E5%80%BC%E4%B8%8E%E4%BB%98%E8%B4%B9%E6%84%8F%E6%84%BF/time-price-choice.md) | [singletonpa](https://github.com/singletonpa/tradeoffs-working-commuting/blob/df726a1c2b5df57858f00db048315588ac12e6bc/README.md#L5-L11) |
-| 定价与成本 | [同样标价 120，为什么一单到手 83，另一单却有 99.60？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%AE%9A%E4%BB%B7%E4%B8%8E%E6%88%90%E6%9C%AC/regional-proceeds.md) | [Jagdish-24](https://github.com/Jagdish-24/Decide-IAP-prices/blob/8ed4ea4686cad57d31aea6a481342e0e8dbb87ac/README.md#L43-L68) |
-| 增长与留存 | [5 次加购、2 笔购买，转化率就是 40% 吗？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%A2%9E%E9%95%BF%E4%B8%8E%E7%95%99%E5%AD%98/session-conversion.md) | [osvalj](https://github.com/osvalj/ga4_bigquery_growth_analytics/blob/a0a611abc59da5b76f22d97535d15d02986aafcd/docs/assumptions.md#L27-L117) |
-| 增长与留存 | [老用户隔月回来，留存表里该怎么算？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%A2%9E%E9%95%BF%E4%B8%8E%E7%95%99%E5%AD%98/monthly-cohorts.md) | [Mitra-Kaviani](https://github.com/Mitra-Kaviani/Cohort-retention-analysis/blob/e12f6e6aea0d8cf270512c131b92777d39bdb31b/README.md#L19-L42) |
+| 用户价值与付费意愿 | [商家愿意多付 20 元，为什么还要测试加价 40 元？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E7%94%A8%E6%88%B7%E4%BB%B7%E5%80%BC%E4%B8%8E%E4%BB%98%E8%B4%B9%E6%84%8F%E6%84%BF/time-price-choice.md) | [singletonpa](https://github.com/singletonpa/tradeoffs-working-commuting/blob/df726a1c2b5df57858f00db048315588ac12e6bc/README.md#L5-L11) |
+| 定价与成本 | [单笔预计可用金额多了 20%，销量最多能降多少？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%AE%9A%E4%BB%B7%E4%B8%8E%E6%88%90%E6%9C%AC/regional-proceeds.md) | [Jagdish-24](https://github.com/Jagdish-24/Decide-IAP-prices/blob/8ed4ea4686cad57d31aea6a481342e0e8dbb87ac/README.md#L43-L68) |
+| 增长与留存 | [加购后购买率，为什么同一批记录能算出四个数？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%A2%9E%E9%95%BF%E4%B8%8E%E7%95%99%E5%AD%98/session-conversion.md) | [osvalj](https://github.com/osvalj/ga4_bigquery_growth_analytics/blob/a0a611abc59da5b76f22d97535d15d02986aafcd/docs/assumptions.md#L27-L117) |
+| 增长与留存 | [两个渠道的次月留存都涨了，整体怎么跌了 19 个百分点？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%A2%9E%E9%95%BF%E4%B8%8E%E7%95%99%E5%AD%98/monthly-cohorts.md) | [deepaksharma0801](https://github.com/deepaksharma0801/ClaudeCode-Skills/blob/dc3d66849f2a5764269e88ba6d291db96740bc5e/skills/data-and-analysis/cohort-retention-analysis/SKILL.md#L28-L56) |
 
 ### [AI 业务转型](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B)　·　4 份
 
 | 主题 | 方法与示例 | 原文选段 |
 | --- | --- | --- |
-| 流程与分工 | [助手请人拍板时，要把哪些事说清楚？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/human-request.md) | [ChefChristoph](https://github.com/ChefChristoph/agent-request-handoff-contract/blob/4f700230ccffbbda7ae5ec7a4d3e513e489f8ab8/docs/request-object.md#L3-L64) |
-| 流程与分工 | [换班后，下一位同事如何接着做？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/shift-handoff.md) | [edgebuildlabs](https://github.com/edgebuildlabs/continuity-contract/blob/bad5a8ff1de6071dc3d1b304315927263a0e5f40/HANDOFF.md#L3-L31) |
-| 知识检索 | [关键词和向量检索的结果不同，先给模型看哪条？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/hybrid-ranking.md) | [SHICHEN-lgtm](https://github.com/SHICHEN-lgtm/Enterprise_RAG/blob/668b4ae8a946fc6e9f2489c35234488de4fde849/README.md#L108-L119) |
-| 知识检索 | [换检索方案，怎样用同一套题公平比较？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/retrieval-benchmark.md) | [jmlon](https://github.com/jmlon/RagEvalTunning/blob/5707032d60dd20bb520a80eaae8eafc7ce144443/README.md#L3-L49) |
+| 流程与分工 | [主管已经点了批准，助手能告诉客户延期成功吗？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/human-request.md) | [ChefChristoph](https://github.com/ChefChristoph/agent-request-handoff-contract/blob/4f700230ccffbbda7ae5ec7a4d3e513e489f8ab8/docs/request-object.md#L3-L64) |
+| 流程与分工 | [夜班交接时，哪些退款决定可以留给 AI？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/shift-handoff.md) | [dominikamichalska](https://github.com/dominikamichalska/ai-decision-toolkit/blob/fb7a0811260e88ca124748eb198331178d29693d/autonomy-boundary-checklist.md#L25-L129) |
+| 知识检索 | [改了混合检索权重，为什么客服还是找不到规则？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/hybrid-ranking.md) | [SHICHEN-lgtm](https://github.com/SHICHEN-lgtm/Enterprise_RAG/blob/668b4ae8a946fc6e9f2489c35234488de4fde849/README.md#L108-L119) |
+| 知识检索 | [两组问答都得 4.4 分，为什么先不选便宜的那组？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/retrieval-benchmark.md) | [jmlon](https://github.com/jmlon/RagEvalTunning/blob/5707032d60dd20bb520a80eaae8eafc7ce144443/README.md#L3-L49) |
 
 ## 场景评审
 

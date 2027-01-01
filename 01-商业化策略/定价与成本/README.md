@@ -4,7 +4,7 @@
 
 ### 方法选编
 
-- [同样标价 120，为什么一单到手 83，另一单却有 99.60？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%AE%9A%E4%BB%B7%E4%B8%8E%E6%88%90%E6%9C%AC/regional-proceeds.md)　从购买力调整算到本币标价，逐项拆开税、平台佣金和预留费用。
+- [单笔预计可用金额多了 20%，销量最多能降多少？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%AE%9A%E4%BB%B7%E4%B8%8E%E6%88%90%E6%9C%AC/regional-proceeds.md)　把税费、平台实扣和内部预留拆开，算清调价后的销量门槛。
 
 ### 案例与模板
 
