@@ -4,6 +4,8 @@
 
 ### 方法选编
 
+- [AI 把耳机续航从 8 小时写成 32 小时，谁能发现？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/product-copy-review.md)　按型号核对宣传数字和使用条件，把发布前的返工一并计入成本。
+- [评估 AI 线索排序，需要导出整套客户档案吗？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/pilot-data-request.md)　用三项汇总数估计线索排序的回报，先算清缺失记录会不会改变采购决定。
 - [主管已经点了批准，助手能告诉客户延期成功吗？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/human-request.md)　把审批意见和业务执行分开，逐笔验证报价是否真的生效。
 - [夜班交接时，哪些退款决定可以留给 AI？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/shift-handoff.md)　用误放、误拦和人审容量决定哪些环节能自动化。
 

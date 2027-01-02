@@ -4,6 +4,7 @@
 
 ### 方法选编
 
+- [缓存命中率提高了，为什么每月反而多花 810 元？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%AE%9A%E4%BB%B7%E4%B8%8E%E6%88%90%E6%9C%AC/prompt-cache-break-even.md)　按订单等待时间拆开算写入费和读取费，判断长缓存值不值得默认开启。
 - [单笔预计可用金额多了 20%，销量最多能降多少？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%AE%9A%E4%BB%B7%E4%B8%8E%E6%88%90%E6%9C%AC/regional-proceeds.md)　把税费、平台实扣和内部预留拆开，算清调价后的销量门槛。
 
 ### 案例与模板

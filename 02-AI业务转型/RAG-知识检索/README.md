@@ -4,6 +4,7 @@
 
 ### 方法选编
 
+- [交换两段回答的顺序，为什么知识库评审的赢家变了？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/judge-order-bias.md)　拿同一对回答做两次盲评，分清裁判偏爱哪个位置、能否稳定复判，以及是否与人工意见一致。
 - [改了混合检索权重，为什么客服还是找不到规则？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/hybrid-ranking.md)　先证明向量检索有结果，再看有效证据有没有进入模型上下文。
 - [两组问答都得 4.4 分，为什么先不选便宜的那组？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/retrieval-benchmark.md)　区分调参结果和发布决定，追查高风险错答、缺题与漏算成本。
 

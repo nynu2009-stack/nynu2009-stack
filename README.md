@@ -47,4 +47,4 @@
 
 ---
 
-[全部 30 份资料与来源](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases)　·　[续费试算表（Excel）](https://github.com/nynu2009-stack/nynu2009-stack/raw/main/cases/enterprise-support/ai-renewal.xlsx)　·　[个人作品集](https://nynu2009-stack.github.io/personal-portfolio/)
+[全部 36 份资料与来源](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/cases)　·　[续费试算表（Excel）](https://github.com/nynu2009-stack/nynu2009-stack/raw/main/cases/enterprise-support/ai-renewal.xlsx)　·　[个人作品集](https://nynu2009-stack.github.io/personal-portfolio/)

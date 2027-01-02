@@ -4,6 +4,8 @@
 
 ### 方法选编
 
+- [广告后台记了 200 个付费客户，预算该翻倍吗？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%A2%9E%E9%95%BF%E4%B8%8E%E7%95%99%E5%AD%98/incremental-acquisition.md)　用随机留出组算新增付费和回本门槛，判断投放预算该停、该维持还是该加。
+- [续费券有限，应该先发给最可能流失的人吗？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%A2%9E%E9%95%BF%E4%B8%8E%E7%95%99%E5%AD%98/renewal-offers.md)　在同一风险档里比较发券与不发券，算上本来就会续费的客户拿走的折扣。
 - [加购后购买率，为什么同一批记录能算出四个数？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%A2%9E%E9%95%BF%E4%B8%8E%E7%95%99%E5%AD%98/session-conversion.md)　先还原每次访问的先后顺序，再决定是否值得改结账流程。
 - [两个渠道的次月留存都涨了，整体怎么跌了 19 个百分点？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%A2%9E%E9%95%BF%E4%B8%8E%E7%95%99%E5%AD%98/monthly-cohorts.md)　固定获客结构，拆开渠道占比变化和同一渠道内的留存变化。
 

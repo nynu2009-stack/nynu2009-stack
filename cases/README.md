@@ -2,11 +2,22 @@
 
 # 案例与评审资料
 
-共 30 份资料，含 8 份方法选编和三个场景下的 22 份案例与模板。
+共 36 份资料，含 14 份方法选编和三个场景下的 22 份案例与模板。每篇选编都区分原方法与自拟案例，点击原文选段可核对出处。
 
 ## 专题资料
 
-以下 8 份资料从业务问题出发。每篇都标出原方法和自拟案例，点击原文选段可核对出处。
+### 本次新增
+
+| 方向 | 业务问题 | 原文选段 |
+| --- | --- | --- |
+| 商业化策略 | [缓存命中率提高了，为什么每月反而多花 810 元？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%AE%9A%E4%BB%B7%E4%B8%8E%E6%88%90%E6%9C%AC/prompt-cache-break-even.md) | [albertocavalcante](https://github.com/albertocavalcante/harness-economics/blob/2e926e65bf0c00208ca9981d8612623b6525b82f/docs/02-prompt-caching.md#L52-L55) |
+| 商业化策略 | [广告后台记了 200 个付费客户，预算该翻倍吗？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%A2%9E%E9%95%BF%E4%B8%8E%E7%95%99%E5%AD%98/incremental-acquisition.md) | [lifesight](https://github.com/lifesight/awesome-marketing-measurement/blob/694908a13584f82f8a320586255eb4fb37cd90e3/README.md#L35-L44) |
+| 商业化策略 | [续费券有限，应该先发给最可能流失的人吗？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5/%E5%A2%9E%E9%95%BF%E4%B8%8E%E7%95%99%E5%AD%98/renewal-offers.md) | [Leviathan-404](https://github.com/Leviathan-404/churn-prediction-microservice/blob/ef42c008f8113ec1cf187129d715423fadb5df48/README.md#L76-L92) |
+| AI 业务转型 | [AI 把耳机续航从 8 小时写成 32 小时，谁能发现？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/product-copy-review.md) | [frblaw](https://github.com/frblaw/ai-policy-templates/blob/080ccd9946bcb676104c036eda7da89bc14aaf5f/ai-policies/ai-policy-for-small-and-medium-businesses/smb-generative-ai-policy-template.md#L55-L65) |
+| AI 业务转型 | [评估 AI 线索排序，需要导出整套客户档案吗？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/Workflow-%E6%B5%81%E7%A8%8B%E4%B8%8E%E5%88%86%E5%B7%A5/pilot-data-request.md) | [CTOpenData](https://github.com/CTOpenData/data-sharing-playbook/blob/d67655ef847c59a5f73792d96b331d687e92e910/1_preparing-a-successful-data-request.md#L27-L34) |
+| AI 业务转型 | [交换两段回答的顺序，为什么知识库评审的赢家变了？](https://github.com/nynu2009-stack/nynu2009-stack/blob/main/02-AI%E4%B8%9A%E5%8A%A1%E8%BD%AC%E5%9E%8B/RAG-%E7%9F%A5%E8%AF%86%E6%A3%80%E7%B4%A2/judge-order-bias.md) | [Rohanr14](https://github.com/Rohanr14/llm-judge-audit/blob/72600689b1cb86b4dc7a63b81d47f97e852ca1cf/README.md#L45-L58) |
+
+## 往期选编
 
 ### [商业化策略](https://github.com/nynu2009-stack/nynu2009-stack/tree/main/01-%E5%95%86%E4%B8%9A%E5%8C%96%E7%AD%96%E7%95%A5)　·　4 份
 
@@ -98,7 +109,7 @@
 
 ### 来源与许可
 
-30 份中文资料取材于 25 个项目。每份资料末尾都附有原文的固定版本、许可和改编说明。所选片段适用 CC0 1.0。其他文件、外链项目及商标的使用条件需分别核对。
+36 份中文资料取材于 31 个项目。每份资料末尾都附有原文的固定版本、许可和改编说明。所选片段适用 CC0 1.0。其他文件、外链项目及商标的使用条件需分别核对。
 
 <details>
 <summary>其他仓库、参考项目与归档</summary>
